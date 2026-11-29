@@ -12,7 +12,7 @@
 - ☁️ Expérience avec **Heroku** et **AWS**
 - 👨‍💻 Tous mes projets sont disponibles sur [GitHub](https://github.com/artik0din)
 - 💬 Demandez-moi à propos de **JavaScript, React, Node.js, Adonis, Docker, CI/CD**
-- 📫 Comment me contacter : **[eric@globodai.com](mailto:eric@globodai.com)**
+- 📫 Comment me contacter : **[eric@payrolless.co](mailto:eric@payrolless.co)**
 
 ---
 
@@ -83,7 +83,7 @@
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/-kevin@globodai.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kevin@globodai.com)
+[![Email](https://img.shields.io/badge/-eric@payrolless.co-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eric@payrolless.co)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ton-profil)
 [![Portfolio](https://img.shields.io/badge/-Portfolio-000000?style=for-the-badge&logo=react&logoColor=white)](https://ton-portfolio.com)
 
